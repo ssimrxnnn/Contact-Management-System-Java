@@ -1,0 +1,34 @@
+------ CONTACT LIST ------
+
+Name: Saanj Patil
+Phone: 3456789012
+Email: saanj.patil@somaiya.edu
+Address: 
+Favourite: No
+Birthday: 
+--------------------------
+
+Name: Yash Shah
+Phone: 4567890123
+Email: yash.s@somaiya.edu
+Address: 
+Favourite: No
+Birthday: 
+--------------------------
+
+Name: Simran Pandey
+Phone: 1234567890
+Email: pandey.sp@somaiya.edu
+Address: 
+Favourite: No
+Birthday: 
+--------------------------
+
+Name: Gurkirat Kaur
+Phone: 2345678901
+Email: gurkirat.s@somaiya.edu
+Address: 
+Favourite: No
+Birthday: 
+--------------------------
+

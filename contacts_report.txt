@@ -1,0 +1,6 @@
+Contacts Report
+================
+
+e31d0904-180f-4240-af38-e7c960bd29e3 | Simran Pandey | 9356304324 | pandey.sp@somaiya.edu | Mumbai | true | 26-09-2006
+5929547c-0a4d-40e9-aba5-dd4ea298c62b | Gurkirat Kaur | 7293558855 | gurkirat.s@somaiya.edu | Mumbai | false | 22-07-2006
+193bf7c3-3405-4c2f-a279-cafe3427792c | Saanj Patil | 9892844505 | saanj.patil@somaiya.edu | Mumbai | false | 18-01-2007
